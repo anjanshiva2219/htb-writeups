@@ -1,0 +1,29 @@
+# --- COMPLIANCE / PRIVACY: never publish these ---
+# Private reference: full solutions, flags, active-box notes — keep local only.
+_private/
+**/*-private.md
+**/*.private.md
+
+# Flags & creds — never commit
+**/flag.txt
+**/flags.txt
+**/*.flag
+**/user.txt
+**/root.txt
+**/loot/
+**/creds*
+**/*.creds
+
+# Scan dumps & raw artifacts (link/summarize in the writeup instead of dumping)
+**/recon/*.nmap
+**/recon/*.gnmap
+**/recon/*.xml
+**/*.pcap
+
+# Env / secrets / tooling noise
+.env
+*.key
+*.pem
+__pycache__/
+.DS_Store
+*.swp

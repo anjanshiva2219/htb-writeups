@@ -4,6 +4,13 @@ _private/
 **/*-private.md
 **/*.private.md
 
+# Active-box full writeups live ONLY in _private/active-machines/ (above).
+# Belt-and-suspenders: any file explicitly tagged active can never be staged.
+**/*-active.md
+**/*.active.md
+# INVARIANT: machines/ holds RETIRED, publishable writeups only.
+# Never place an active-machine full writeup in machines/. If in doubt -> _private/.
+
 # Flags & creds — never commit
 **/flag.txt
 **/flags.txt
